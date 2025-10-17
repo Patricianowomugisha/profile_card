@@ -1,0 +1,15 @@
+# Flutter/Dart
+.dart_tool/
+.pub/
+build/
+.idea/
+.vscode/
+ios/Pods/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+pubspec.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+.env
